@@ -1,0 +1,147 @@
+/* Item Page Styles */
+.item-page {
+  background: #fffdf4;
+  min-height: 100vh;
+  font-family: 'Poppins', Arial, sans-serif;
+  padding-bottom: 0;
+}
+.item-main {
+  display: flex;
+  gap: 48px;
+  padding: 40px 80px 0 80px;
+}
+.item-img img {
+  width: 400px;
+  border-radius: 24px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+}
+.item-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.item-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #1a2a49;
+}
+.item-desc {
+  color: #666;
+  margin-bottom: 8px;
+}
+.item-price {
+  font-size: 1.5rem;
+  color: #ff6f3c;
+  font-weight: 600;
+}
+.item-rating {
+  color: #222;
+  margin-bottom: 8px;
+}
+.item-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.item-qty {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.item-qty button {
+  background: #eee;
+  border: none;
+  border-radius: 4px;
+  padding: 4px 10px;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+.item-add {
+  background: #ff6f3c;
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+.item-add:hover {
+  background: #e67e22;
+}
+.item-meta {
+  color: #888;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+}
+.item-share {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.item-social {
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+.item-tabs {
+  display: flex;
+  gap: 8px;
+  margin: 32px 80px 0 80px;
+}
+.item-tab {
+  background: #fff;
+  border: none;
+  border-radius: 6px 6px 0 0;
+  padding: 10px 32px;
+  font-size: 1rem;
+  color: #222;
+  cursor: pointer;
+  font-weight: 600;
+}
+.item-tab.active {
+  background: #ff6f3c;
+  color: #fff;
+}
+.item-tab-content {
+  background: #fff;
+  padding: 24px 80px;
+  color: #666;
+  border-radius: 0 0 12px 12px;
+  margin-bottom: 32px;
+}
+.item-similar {
+  margin: 0 80px 32px 80px;
+}
+.item-similar h3 {
+  font-size: 1.3rem;
+  margin-bottom: 16px;
+  color: #1a2a49;
+}
+.item-similar-list {
+  display: flex;
+  gap: 24px;
+}
+.item-similar-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  padding: 16px;
+  width: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.item-similar-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.item-old-price {
+  text-decoration: line-through;
+  color: #888;
+  font-size: 0.95rem;
+}

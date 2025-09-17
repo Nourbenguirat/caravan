@@ -1,0 +1,236 @@
+
+.about-page {
+  font-family: 'Poppins', Arial, sans-serif;
+  background: #fff8f0;
+  color: #222;
+  position: relative;
+  z-index: 5;
+  width: 100vw;
+  min-height: 100vh;
+  overflow-x: hidden;
+  margin: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Hero Section */
+.about-hero {
+  display: flex;
+  align-items: space-between;
+  justify-content: center;
+  gap: 48px;
+  padding: 60px ;
+  background: #fff8f0;
+}
+.about-hero-images {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.about-hero-img.main {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 24px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+}
+.about-hero-img-group {
+  display: flex;
+  gap: 12px;
+}
+.about-hero-img.small {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+}
+.about-hero-content {
+  max-width: max-content;
+}
+.about-hero-content h2 {
+  font-size: 32px;
+  color: #e67e22;
+  margin-bottom: 18px;
+}
+.about-hero-content p {
+  
+  margin-bottom: 20px 0;
+  color: #666;
+}
+.about-hero-btn {
+  background: #e67e22;
+  color: #fff8f0;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 24px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.about-hero-btn:hover {
+  background: #cf711f;
+}
+
+/* Why Choose Us */
+.about-why {
+  background: #fff8f0;
+  padding: 60px 20px;
+  text-align: center;
+}
+.about-why h3 {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 24px;
+}
+.about-why-images {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+.about-why-img {
+  width: 160px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+}
+.about-why-features {
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+  margin-top: 18px;
+}
+.about-why-feature {
+  background: #fff8f0;
+  border-radius: 14px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  padding: 18px 24px;
+  width: 180px;
+}
+.about-why-feature span {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 8px;
+}
+.about-why-feature h4 {
+  color: #e67e22;
+  margin-bottom: 6px;
+}
+.about-why-feature p {
+  color: #e67e22;
+  font-size: 0.98rem;
+}
+
+/* Team Section */
+.about-team {
+  background: #fff8f0;
+  padding: 60px 20px;
+  text-align: center;
+}
+.about-team h3 {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 32px;
+  letter-spacing: 1px;
+}
+.about-team-list {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+.about-team-card {
+  background: #fff8f0;
+  border-radius: 16px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 180px;
+  text-align: center;
+}
+.about-team-img {
+  width: 100%;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+.about-team-card h4 {
+  color: #e67e22;
+  margin-bottom: 4px;
+}
+.about-team-card p {
+  color: #888;
+  font-size: 0.95rem;
+}
+
+/* Customers Section */
+.about-customers {
+  background: #f6f6ee;
+  padding: 60px 20px;
+  text-align: center;
+}
+.about-customers h3 {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 32px;
+}
+.about-customers-list {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+.about-customer-card {
+  background: #fff8f0;
+  border-radius: 16px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+  padding: 24px 28px 18px 28px;
+  width: 300px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.about-customer-img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 12px;
+}
+.about-customer-card p {
+  color: #444;
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+.about-customer-card span {
+  color: #e67e22;
+  font-size: 0.98rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .about-hero {
+    flex-direction: column;
+    gap: 32px;
+    padding: 40px 2vw 30px 2vw;
+  }
+  .about-why-features, .about-team-list, .about-customers-list {
+    gap: 18px;
+  }
+}
+@media (max-width: 600px) {
+  .about-hero-content h2, .about-why h3, .about-team h3, .about-customers h3 {
+    font-size: 1.3rem;
+  }
+  .about-hero-img.main, .about-why-img {
+    width: 120px;
+    height: 80px;
+  }
+  .about-team-card, .about-customer-card {
+    width: 90vw;
+    min-width: 0;
+  }
+}
